@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Aaqila! 🎉</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ffb3ba, #ffdfba, #ffe4e1); /* Lebih banyak nuansa pink lembut */
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            overflow: hidden;
+            color: #d63384; /* Pink gelap untuk teks */
+        }
+        .container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        /* Confetti falling animation */
+        .confetti {
+            position: absolute;
+            top: -10px;
+            width: 10px;
+            height: 10px;
+            background: #ff69b4;
+            animation: fall 3s linear infinite;
+        }
+        .confetti:nth-child(odd) {
+            background: #ffb6c1;
+            animation-delay: 0.5s;
+        }
+        .confetti:nth-child(even) {
+            background: #ffc0cb;
+            animation-delay: 1s;
+        }
+        @keyframes fall {
+            to { transform: translateY(100vh) rotate(360deg); }
+        }
+        .intro {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeInBounce 2s ease-in-out forwards;
+        }
+        .intro svg {
+            width: 120px;
+            height: auto;
+            margin: 15px;
+            animation: wiggle 1s infinite alternate;
+        }
+        .message {
+            font-size: 2.5em;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(50px) scale(0.8);
+            animation: slideUpScale 1s ease-out forwards;
+            text-shadow: 2px 2px 4px rgba(255, 182, 193, 0.5);
+            white-space: nowrap;
+            overflow: hidden;
+            border-right: 2px solid #d63384; /* Cursor effect */
+        }
+        .cake {
+            width: 350px;
+            height: auto;
+            opacity: 0;
+            animation: zoomInShake 1s ease-out forwards;
+        }
+        .candle {
+            position: absolute;
+            top: 15%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 25px;
+            height: 60px;
+            background: #fff;
+            border-radius: 12px;
+            opacity: 0;
+            animation: lightUpGlow 1s ease-out 0.5s forwards;
+            box-shadow: 0 0 10px #ff4500;
+        }
+        .flame {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 25px;
+            background: #ff4500;
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            opacity: 0;
+            animation: flickerGlow 0.5s infinite alternate, appear 1s ease-out 0.5s forwards;
+        }
+        .final-message {
+            font-size: 1.8em;
+            text-align: center;
+            opacity: 0;
+            animation: fadeInPulse 2s ease-out 1s forwards;
+            white-space: normal; /* Mengizinkan wrap ke baris bawah jika panjang */
+            word-wrap: break-word; /* Memecah kata panjang jika perlu */
+            max-width: 90vw; /* Membatasi lebar agar tidak keluar layar */
+            overflow: visible; /* Mengizinkan teks wrap tanpa hidden */
+            border-right: 2px solid #d63384;
+        }
+        .closing {
+            font-size: 1.4em;
+            text-align: center;
+            opacity: 0;
+            animation: fadeInHeart 2s ease-out 2s forwards;
+        }
+        @keyframes fadeInBounce {
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes wiggle {
+            to { transform: rotate(5deg); }
+        }
+        @keyframes slideUpScale {
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        @keyframes zoomInShake {
+            0% { opacity: 0; transform: scale(0.5); }
+            50% { transform: scale(1.1); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        @keyframes lightUpGlow {
+            to { opacity: 1; box-shadow: 0 0 20px #ff4500; }
+        }
+        @keyframes flickerGlow {
+            to { transform: translateX(-50%) scale(1.2); box-shadow: 0 0 10px #ff4500; }
+        }
+        @keyframes appear {
+            to { opacity: 1; }
+        }
+        @keyframes fadeInPulse {
+            0% { opacity: 0; }
+            50% { opacity: 1; transform: scale(1.05); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        @keyframes fadeInHeart {
+            to { opacity: 1; transform: scale(1.1); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Lagu belakangan saja, jadi dihapus untuk sekarang -->
+    
+    <!-- Confetti elements for more merriment -->
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    
+    <div class="container">
+        <!-- Step 1: Intro lebih meriah dengan SVG inline untuk gambar -->
+        <div class="intro" id="intro">
+            <!-- Pink Balloon SVG -->
+            <svg viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="50" cy="70" rx="40" ry="50" fill="#ffb3ba"/>
+                <rect x="45" y="120" width="10" height="30" fill="#333"/>
+            </svg>
+            <!-- Pink Teddy Bear SVG -->
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="40" r="30" fill="#ffb3ba"/>
+                <circle cx="35" cy="30" r="5" fill="#333"/>
+                <circle cx="65" cy="30" r="5" fill="#333"/>
+                <ellipse cx="50" cy="50" rx="10" ry="5" fill="#333"/>
+                <circle cx="40" cy="60" r="8" fill="#ffb3ba"/>
+                <circle cx="60" cy="60" r="8" fill="#ffb3ba"/>
+            </svg>
+            <!-- Pink Unicorn SVG -->
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="30" fill="#ffb3ba"/>
+                <polygon points="50,20 45,35 55,35" fill="#ffb3ba"/>
+                <circle cx="45" cy="45" r="3" fill="#333"/>
+                <circle cx="55" cy="45" r="3" fill="#333"/>
+                <ellipse cx="50" cy="55" rx="5" ry="3" fill="#333"/>
+            </svg>
+            <!-- Heart Confetti SVG -->
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 90 L20 60 L20 30 L50 10 L80 30 L80 60 Z" fill="#ff69b4"/>
+            </svg>
+            <!-- Pink Star SVG -->
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="50,10 61,35 90,35 68,57 79,82 50,66 21,82 32,57 10,35 39,35" fill="#ffb3ba"/>
+            </svg>
+            <!-- Pink Cupcake SVG -->
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect x="30" y="50" width="40" height="30" fill="#ffb3ba"/>
+                <circle cx="50" cy="40" r="20" fill="#ffb3ba"/>
+                <circle cx="45" cy="35" r="3" fill="#ff69b4"/>
+                <circle cx="55" cy="35" r="3" fill="#ff69b4"/>
+            </svg>
+        </div>
+        
+        <!-- Step 2: Greeting dengan efek typewriter -->
+        <div class="message" id="greeting" style="display: none;"></div>
+        
+        <!-- Step 3: Birthday wish dengan efek typewriter -->
+        <div class="message" id="birthday-wish" style="display: none;"></div>
+        
+        <!-- Step 4: Cake animation dengan SVG inline -->
+        <div id="cake-section" style="display: none; position: relative;">
+            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" class="cake">
+                <rect x="50" y="100" width="200" height="80" fill="#ffb3ba"/>
+                <rect x="70" y="80" width="160" height="20" fill="#ffb3ba"/>
+                <circle cx="100" cy="70" r="15" fill="#ff69b4"/>
+                <circle cx="150" cy="70" r="15" fill="#ff69b4"/>
+                <circle cx="200" cy="70" r="15" fill="#ff69b4"/>
+            </svg>
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+        </div>
+        
+        <!-- Step 5: Final message dengan efek typewriter -->
+        <div class="final-message" id="final-message" style="display: none;"></div>
+        
+        <!-- Step 6: Closing lebih lucu -->
+        <div class="closing" id="closing" style="display: none;">
+            😘 Dengan cinta dan kasih dari ku 😘💋
+        </div>
+    </div>
+
+    <script>
+        // Fungsi typewriter effect
+        function typeWriter(element, text, speed = 100) {
+            let i = 0;
+            element.textContent = '';
+            function type() {
+                if (i < text.length) {
+                    element.textContent += text.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                }
+            }
+            type();
+        }
+
+        // JavaScript untuk kontrol animasi step-by-step dengan total durasi ~12 detik
+        document.addEventListener('DOMContentLoaded', function() {
+            // Step 1: Intro 2 detik
+            setTimeout(function() {
+                document.getElementById('intro').style.display = 'none';
+                document.getElementById('greeting').style.display = 'block';
+                typeWriter(document.getElementById('greeting'), 'Hallo, Aaqila Naurah Rayyani 💖');
+            }, 2000);
+            
+            // Step 2: Greeting typewriter ~2 detik, lalu birthday wish
+            setTimeout(function() {
+                document.getElementById('greeting').style.display = 'none';
+                document.getElementById('birthday-wish').style.display = 'block';
+                typeWriter(document.getElementById('birthday-wish'), 'Selamat ulang tahun ke - 17 yaa 🎂');
+            }, 5000);
+            
+            // Step 3: Birthday wish typewriter ~2 detik, lalu cake
+            setTimeout(function() {
+                document.getElementById('birthday-wish').style.display = 'none';
+                document.getElementById('cake-section').style.display = 'block';
+            }, 8000);
+            
+            // Step 4: Cake 2 detik, lalu final message
+            setTimeout(function() {
+                document.getElementById('cake-section').style.display = 'none';
+                document.getElementById('final-message').style.display = 'block';
+                typeWriter(document.getElementById('final-message'), 'Semoga di usia kamu yang ke - 17 ini dapat berjalan sesuai dengan keinginan kamu dan segala keinginan kamu ingingkan dapat tercapai, aamiinn 🌟');
+            }, 10000);
+            
+            // Step 5: Final message typewriter ~2 detik, lalu closing
+            setTimeout(function() {
+                document.getElementById('closing').style.display = 'block';
+            }, 13000);
+        });
+    </script>
+</body>
+</html>
